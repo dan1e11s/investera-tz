@@ -1,0 +1,82 @@
+.shareholder-structure {
+  background-color: var(--background-color);
+  padding: 32px;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(23, 35, 57, 0.06);
+  max-width: 1440px;
+  width: 100%;
+
+  .title {
+    font-size: 22px;
+    font-weight: 600;
+    margin-bottom: 24px;
+  }
+
+  .content {
+    display: flex;
+    flex-direction: row;
+    gap: 24px;
+
+    .table-section {
+      flex: 1;
+
+      .ant-table {
+        margin-bottom: 12px;
+      }
+
+      .date {
+        display: block;
+        font-size: 14px;
+        color: #454f61;
+      }
+    }
+
+    .chart-section {
+      flex: 1;
+    }
+  }
+
+  @media (max-width: 768px) {
+    padding: 16px;
+
+    .content {
+      flex-direction: column;
+
+      .chart-section {
+        height: 250px;
+      }
+    }
+  }
+}
+
+th.ant-table-cell {
+  background-color: #172339 !important;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 700 !important;
+  font-size: 12px;
+  color: #fff !important;
+}
+
+td.ant-table-cell {
+  background-color: rgba(17, 17, 18, 0.04) !important;
+}
+
+tr.ant-table-row-level-0 .ant-table-cell:first-child {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 600;
+  font-size: 14px;
+  color: #172339 !important;
+}
+
+tr.ant-table-row-level-0 .ant-table-cell:last-child {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  color: #172339;
+}
+
+li.recharts-legend-item {
+  padding-bottom: 12px;
+  margin-bottom: 12px;
+  border-bottom: 1px solid rgba(17, 17, 18, 0.16);
+}
